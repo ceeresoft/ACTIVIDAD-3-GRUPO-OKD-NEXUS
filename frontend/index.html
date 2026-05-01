@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eco Store | Productos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="promo-bar">
+    <span><i class="ri-truck-line"></i> Envio gratis desde $50</span>
+    <span><i class="ri-bank-card-line"></i> Cuotas sin interes</span>
+    <span><i class="ri-shield-check-line"></i> Compra protegida</span>
+  </div>
+  <header class="topbar">
+    <a href="/" class="brand" data-link><i class="ri-store-2-line"></i>Eco Store</a>
+    <label class="search-box top-search">
+      <i class="ri-search-line"></i>
+      <input id="topSearchInput" type="search" placeholder="Buscar productos, marcas y mas..." />
+    </label>
+    <nav>
+      <a class="nav-link" href="/" data-link>Inicio</a>
+      <a class="nav-link" href="/cart" data-link><i class="ri-shopping-cart-2-line"></i> Carrito <span id="cartCountBadge" class="badge">0</span></a>
+    </nav>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
